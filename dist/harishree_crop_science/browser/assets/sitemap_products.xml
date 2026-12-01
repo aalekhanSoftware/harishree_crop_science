@@ -852,6 +852,7 @@
     <priority>0.9</priority>
     <lastmod>2026-09-07</lastmod>
   </url>
+  <!-- TAIGAR 22 product - commented out, may be re-enabled later
   <url>
     <loc>https://harishreecropscience.com/products/lime-sulphur-22-sc-taigar-22</loc>
     <changefreq>weekly</changefreq>
@@ -882,6 +883,7 @@
     <priority>0.9</priority>
     <lastmod>2026-09-07</lastmod>
   </url>
+  -->
   <url>
     <loc>https://harishreecropscience.com/products/sulphur-55-16-sc</loc>
     <changefreq>weekly</changefreq>

@@ -418,13 +418,13 @@ export class Sulphur5516ScSulf55Component implements OnInit, OnDestroy {
   ];
 
   relatedProducts = [
-    {
-      name: 'TAIGAR 22 (Lime Sulphur 22% SC)',
-      description: 'Organic-compatible sulphur fungicide and miticide for powdery mildew, scab, rust, and mites on fruit crops.',
-      route: '/products/lime-sulphur-22-sc-taigar-22',
-      image: 'assets/products/fungicide/lime-sulphur-22-sc.png',
-      imageAlt: 'TAIGAR 22 Lime Sulphur 22% SC fungicide by Harishree Crop Science'
-    },
+    // {
+    //   name: 'TAIGAR 22 (Lime Sulphur 22% SC)',
+    //   description: 'Organic-compatible sulphur fungicide and miticide for powdery mildew, scab, rust, and mites on fruit crops.',
+    //   route: '/products/lime-sulphur-22-sc-taigar-22',
+    //   image: 'assets/products/fungicide/lime-sulphur-22-sc.png',
+    //   imageAlt: 'TAIGAR 22 Lime Sulphur 22% SC fungicide by Harishree Crop Science'
+    // },
     {
       name: 'H-Tilt (Propiconazole 25% EC)',
       description: 'Systemic triazole fungicide for rusts, leaf spots, and powdery mildew across cereals and horticultural crops.',

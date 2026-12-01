@@ -404,13 +404,13 @@ export class ProductService {
           fullDescription: 'GALION WAY (Picoxystrobin 7.05% + Propiconazole 11.71% SC) is a premium dual-action strobilurin + triazole systemic fungicide by Harishree Crop Science for preventive and curative control of blast, rust, leaf spot, alternaria, anthracnose, sheath blight, and powdery mildew across paddy, wheat, soybean, groundnut, maize, cotton, chilli, and tomato. Recommended dose: 30 ml per pump.',
           url: 'products/picoxystrobin-propiconazole-sc-galion-way'
         },
-        {
-          name: 'TAIGAR 22',
-          image: 'assets/products/fungicide/lime-sulphur-22-sc.png',
-          description: 'Lime Sulphur 22% SC organic-compatible fungicide and miticide',
-          fullDescription: 'TAIGAR 22 (Lime Sulphur 22% SC) is a sulphur-based, organic-compatible contact fungicide and miticide by Harishree Crop Science for powdery mildew, scab, rust, mite infestation, fungal spots, sooty mold, and leaf-curl-related fungal infection across apple, grapes, pomegranate, citrus, mango, chilli, and vegetables. Recommended dose: 3 litres per acre.',
-          url: 'products/lime-sulphur-22-sc-taigar-22'
-        },
+        // {
+        //   name: 'TAIGAR 22',
+        //   image: 'assets/products/fungicide/lime-sulphur-22-sc.png',
+        //   description: 'Lime Sulphur 22% SC organic-compatible fungicide and miticide',
+        //   fullDescription: 'TAIGAR 22 (Lime Sulphur 22% SC) is a sulphur-based, organic-compatible contact fungicide and miticide by Harishree Crop Science for powdery mildew, scab, rust, mite infestation, fungal spots, sooty mold, and leaf-curl-related fungal infection across apple, grapes, pomegranate, citrus, mango, chilli, and vegetables. Recommended dose: 3 litres per acre.',
+        //   url: 'products/lime-sulphur-22-sc-taigar-22'
+        // },
         {
           name: 'SULF 55',
           image: 'assets/products/fungicide/sulphur-55-16-sc.png',
